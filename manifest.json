@@ -1,7 +1,7 @@
 {
   "name": "DocNotes",
   "short_name": "DocNotes",
-  "description": "文件編輯器",
+  "description": "DocNotes",
   "lang": "zh-HK",
   "start_url": "./index.html",
   "scope": "./",
