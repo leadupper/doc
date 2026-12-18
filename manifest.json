@@ -1,7 +1,7 @@
 {
-  "name": "離線文件編輯器",
-  "short_name": "文件編輯器",
-  "description": "支援 TXT、HTML、DOC 與 DOCX 的離線多格式文件編輯器",
+  "name": "DocNotes",
+  "short_name": "DocNotes",
+  "description": "文件編輯器",
   "lang": "zh-HK",
   "start_url": "./index.html",
   "scope": "./",
