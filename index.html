@@ -1,13 +1,6 @@
 <!DOCTYPE html>
-<html lang="zh-HK" data-theme="light"><head>
-
-
-
-
-
-
-
-
+<html lang="zh-HK" data-theme="light">
+  <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
 <meta name="theme-color" content="#0f172a">
@@ -16,7 +9,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="文件編輯器">
 <meta name="description" content="100% 離線單檔 HTML5 + CSS3 + JavaScript + WebGL + WebAssembly PWA 多格式文件編輯器（支援 TXT / HTML / DOC / DOCX）">
-<title>文件編輯器 — 離線 TXT / HTML / DOC / DOCX 編輯器</title>
+<title>DocNotes</title>
 <link id="pwa-manifest-link" rel="manifest" href="data:application/manifest+json;base64,ewogICJuYW1lIjogIumboue3muaWh+S7tue3qOi8r+WZqCIsCiAgInNob3J0X25hbWUiOiAi5paH5Lu257eo6Lyv5ZmoIiwKICAiZGVzY3JpcHRpb24iOiAiMTAwJSDpm6Lnt5ogSFRNTDUgLyBXZWJHTCAvIFdlYkFzc2VtYmx5IFRYVCwgSFRNTCwgRE9DLCBET0NYIOe3qOi8r+WZqCIsCiAgInN0YXJ0X3VybCI6ICIuL29mZmxpbmVfZG9jX2VkaXRvci5odG1sIiwKICAiZGlzcGxheSI6ICJzdGFuZGFsb25lIiwKICAiYmFja2dyb3VuZF9jb2xvciI6ICIjMGIxMTIwIiwKICAidGhlbWVfY29sb3IiOiAiIzI1NjNlYiIsCiAgImljb25zIjogWwogICAgewogICAgICAic3JjIjogImRhdGE6aW1hZ2Uvc3ZnK3htbDtiYXNlNjQsUEhOMlp5QjRiV3h1Y3owaWFIUjBjRG92TDNkM2R5NTNNeTV2Y21jdk1qQXdNQzl6ZG1jaUlIWnBaWGRDYjNnOUlqQWdNQ0ExTVRJZ05URXlJajQ4WkdWbWN6NDhiR2x1WldGeVIzSmhaR2xsYm5RZ2FXUTlJbWNpSUhneFBTSXdJaUI1TVQwaU1DSWdlREk5SWpFaUlIa3lQU0l4SWo0OGMzUnZjQ0J2Wm1aelpYUTlJakFsSWlCemRHOXdMV052Ykc5eVBTSWpNalUyTTJWaUlpOCtQSE4wYjNBZ2IyWm1jMlYwUFNJeE1EQWxJaUJ6ZEc5d0xXTnZiRzl5UFNJak1EWmlObVEwSWk4K1BDOXNhVzVsWVhKSGNtRmthV1Z1ZEQ0OEwyUmxabk0rUEhKbFkzUWdkMmxrZEdnOUlqVXhNaUlnYUdWcFoyaDBQU0kxTVRJaUlISjRQU0l4TVRJaUlHWnBiR3c5SW5WeWJDZ2paeWtpTHo0OGNtVmpkQ0I0UFNJeE1qQWlJSGs5SWprMklpQjNhV1IwYUQwaU1qY3lJaUJvWldsbmFIUTlJak15TUNJZ2NuZzlJalF3SWlCbWFXeHNQU0lqWm1abUlpOCtQSEpsWTNRZ2VEMGlNVFk0SWlCNVBTSXhOamdpSUhkcFpIUm9QU0l4TnpZaUlHaGxhV2RvZEQwaU1qZ2lJSEo0UFNJeE5DSWdabWxzYkQwaUl6STFOak5sWWlJdlBqeHlaV04wSUhnOUlqRTJPQ0lnZVQwaU1qSTRJaUIzYVdSMGFEMGlNVGMySWlCb1pXbG5hSFE5SWpJd0lpQnllRDBpTVRBaUlHWnBiR3c5SWlNNU5HRXpZamdpTHo0OGNtVmpkQ0I0UFNJeE5qZ2lJSGs5SWpJM05pSWdkMmxrZEdnOUlqRTBOQ0lnYUdWcFoyaDBQU0l5TUNJZ2NuZzlJakV3SWlCbWFXeHNQU0lqT1RSaE0ySTRJaTgrUEhKbFkzUWdlRDBpTVRZNElpQjVQU0l6TWpRaUlIZHBaSFJvUFNJeE1EUWlJR2hsYVdkb2REMGlNakFpSUhKNFBTSXhNQ0lnWm1sc2JEMGlJekEyWWpaa05DSXZQand2YzNablBnPT0iLAogICAgICAic2l6ZXMiOiAiMTkyeDE5MiIsCiAgICAgICJ0eXBlIjogImltYWdlL3N2Zyt4bWwiLAogICAgICAicHVycG9zZSI6ICJhbnkgbWFza2FibGUiCiAgICB9LAogICAgewogICAgICAic3JjIjogImRhdGE6aW1hZ2Uvc3ZnK3htbDtiYXNlNjQsUEhOMlp5QjRiV3h1Y3owaWFIUjBjRG92TDNkM2R5NTNNeTV2Y21jdk1qQXdNQzl6ZG1jaUlIWnBaWGRDYjNnOUlqQWdNQ0ExTVRJZ05URXlJajQ4WkdWbWN6NDhiR2x1WldGeVIzSmhaR2xsYm5RZ2FXUTlJbWNpSUhneFBTSXdJaUI1TVQwaU1DSWdlREk5SWpFaUlIa3lQU0l4SWo0OGMzUnZjQ0J2Wm1aelpYUTlJakFsSWlCemRHOXdMV052Ykc5eVBTSWpNalUyTTJWaUlpOCtQSE4wYjNBZ2IyWm1jMlYwUFNJeE1EQWxJaUJ6ZEc5d0xXTnZiRzl5UFNJak1EWmlObVEwSWk4K1BDOXNhVzVsWVhKSGNtRmthV1Z1ZEQ0OEwyUmxabk0rUEhKbFkzUWdkMmxrZEdnOUlqVXhNaUlnYUdWcFoyaDBQU0kxTVRJaUlISjRQU0l4TVRJaUlHWnBiR3c5SW5WeWJDZ2paeWtpTHo0OGNtVmpkQ0I0UFNJeE1qQWlJSGs5SWprMklpQjNhV1IwYUQwaU1qY3lJaUJvWldsbmFIUTlJak15TUNJZ2NuZzlJalF3SWlCbWFXeHNQU0lqWm1abUlpOCtQSEpsWTNRZ2VEMGlNVFk0SWlCNVBTSXhOamdpSUhkcFpIUm9QU0l4TnpZaUlHaGxhV2RvZEQwaU1qZ2lJSEo0UFNJeE5DSWdabWxzYkQwaUl6STFOak5sWWlJdlBqeHlaV04wSUhnOUlqRTJPQ0lnZVQwaU1qSTRJaUIzYVdSMGFEMGlNVGMySWlCb1pXbG5hSFE5SWpJd0lpQnllRDBpTVRBaUlHWnBiR3c5SWlNNU5HRXpZamdpTHo0OGNtVmpkQ0I0UFNJeE5qZ2lJSGs5SWpJM05pSWdkMmxrZEdnOUlqRTBOQ0lnYUdWcFoyaDBQU0l5TUNJZ2NuZzlJakV3SWlCbWFXeHNQU0lqT1RSaE0ySTRJaTgrUEhKbFkzUWdlRDBpTVRZNElpQjVQU0l6TWpRaUlIZHBaSFJvUFNJeE1EUWlJR2hsYVdkb2REMGlNakFpSUhKNFBTSXhNQ0lnWm1sc2JEMGlJekEyWWpaa05DSXZQand2YzNablBnPT0iLAogICAgICAic2l6ZXMiOiAiNTEyeDUxMiIsCiAgICAgICJ0eXBlIjogImltYWdlL3N2Zyt4bWwiLAogICAgICAicHVycG9zZSI6ICJhbnkgbWFza2FibGUiCiAgICB9CiAgXQp9">
 <link id="pwa-icon-link" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='100%25' stop-color='%2306b6d4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='128' height='128' rx='28' fill='url(%23g)'/%3E%3Crect x='30' y='24' width='68' height='80' rx='10' fill='%23ffffff' fill-opacity='0.96'/%3E%3Crect x='42' y='42' width='44' height='7' rx='3.5' fill='%232563eb'/%3E%3Crect x='42' y='57' width='44' height='5' rx='2.5' fill='%2394a3b8'/%3E%3Crect x='42' y='69' width='36' height='5' rx='2.5' fill='%2394a3b8'/%3E%3Crect x='42' y='81' width='26' height='5' rx='2.5' fill='%2306b6d4'/%3E%3C/svg%3E">
 <style>
